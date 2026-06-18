@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color background
+color primary
+color primary_dark
+color text_primary
+color text_secondary
+color white
+id action_logout
+id btn_login
+id check_box
+id et_description
+id et_password
+id et_title
+id et_username
+id fab
+id recycler_view
+id toolbar
+id tv_description
+id tv_empty
+id tv_register
+id tv_title
+layout activity_login
+layout activity_task_list
+layout dialog_task
+layout item_task
+menu menu_main
+string action_logout
+string app_name
+style Theme.TaskManager
