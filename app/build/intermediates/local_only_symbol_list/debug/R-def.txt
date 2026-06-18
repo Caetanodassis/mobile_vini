@@ -8,6 +8,8 @@ color text_primary
 color text_secondary
 color white
 id action_logout
+id action_search
+id btn_delete
 id btn_login
 id check_box
 id et_description

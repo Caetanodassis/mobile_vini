@@ -5,6 +5,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.CheckBox;
+import android.widget.ImageButton;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -21,6 +22,9 @@ public final class ItemTaskBinding implements ViewBinding {
   private final MaterialCardView rootView;
 
   @NonNull
+  public final ImageButton btnDelete;
+
+  @NonNull
   public final CheckBox checkBox;
 
   @NonNull
@@ -29,9 +33,10 @@ public final class ItemTaskBinding implements ViewBinding {
   @NonNull
   public final TextView tvTitle;
 
-  private ItemTaskBinding(@NonNull MaterialCardView rootView, @NonNull CheckBox checkBox,
-      @NonNull TextView tvDescription, @NonNull TextView tvTitle) {
+  private ItemTaskBinding(@NonNull MaterialCardView rootView, @NonNull ImageButton btnDelete,
+      @NonNull CheckBox checkBox, @NonNull TextView tvDescription, @NonNull TextView tvTitle) {
     this.rootView = rootView;
+    this.btnDelete = btnDelete;
     this.checkBox = checkBox;
     this.tvDescription = tvDescription;
     this.tvTitle = tvTitle;
@@ -64,6 +69,12 @@ public final class ItemTaskBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.btn_delete;
+      ImageButton btnDelete = ViewBindings.findChildViewById(rootView, id);
+      if (btnDelete == null) {
+        break missingId;
+      }
+
       id = R.id.check_box;
       CheckBox checkBox = ViewBindings.findChildViewById(rootView, id);
       if (checkBox == null) {
@@ -82,7 +93,8 @@ public final class ItemTaskBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ItemTaskBinding((MaterialCardView) rootView, checkBox, tvDescription, tvTitle);
+      return new ItemTaskBinding((MaterialCardView) rootView, btnDelete, checkBox, tvDescription,
+          tvTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

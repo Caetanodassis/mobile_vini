@@ -1,4 +1,4 @@
-#Thu Jun 18 09:38:13 BRT 2026
+#Thu Jun 18 10:25:08 BRT 2026
 base.0=C\:\\Users\\aluno\\Downloads\\TaskManager_Corrigido\\TaskManager\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
 base.1=C\:\\Users\\aluno\\Downloads\\TaskManager_Corrigido\\TaskManager\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
 base.2=C\:\\Users\\aluno\\Downloads\\TaskManager_Corrigido\\TaskManager\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\10\\classes.dex
